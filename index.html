@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedAlerto | Master Your Health</title>
+    <meta name="description" content="MedAlerto is a modern health tracking application to monitor vitals, manage medications, and schedule alerts effortlessly.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Background Gradient and Glow effects -->
+    <div class="bg-glow top-glow"></div>
+    <div class="bg-glow bottom-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/icons/app_icon.png" alt="MedAlerto Logo" style="width: 32px; height: 32px; border-radius: 6px;">
+                <span>MedAlerto</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#screens">App Screens</a>
+                <a href="#about">About</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#" class="btn btn-primary">Get App</a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-menu">
+        <a href="#features">Features</a>
+        <a href="#screens">App Screens</a>
+        <a href="#about">About</a>
+        <a href="#" class="btn btn-primary">Get App</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content fade-up">
+                <div class="badge">
+                    <span class="badge-dot"></span> V2.0 Now Available
+                </div>
+                <h1 class="hero-title">Health Tracking, <span>Reimagined</span></h1>
+                <p class="hero-subtitle">
+                    Manage medications, monitor vitals, and receive alerts effortlessly in one beautifully designed app.
+                </p>
+                <div class="hero-cta">
+                    <a href="#" class="btn btn-primary btn-large">
+                        Start for Free
+                        <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                    <a href="#screens" class="btn btn-glass btn-large">
+                        Explore the App
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="user-avatars">
+                            <div class="avatar" style="background-image: url('https://i.pravatar.cc/100?img=1')"></div>
+                            <div class="avatar" style="background-image: url('https://i.pravatar.cc/100?img=2')"></div>
+                            <div class="avatar" style="background-image: url('https://i.pravatar.cc/100?img=3')"></div>
+                            <div class="avatar more">+2k</div>
+                        </div>
+                        <div class="stat-text">
+                            <div class="stars">
+                                <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i>
+                            </div>
+                            <span>Loved by 10,000+ users</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual fade-up delay-1">
+                <div class="mockup-container">
+                    <!-- Glass floating cards to simulate UI -->
+                    <div class="glass-card floating-card card-1">
+                        <div class="card-header">
+                            <img src="assets/icons/pills.svg" alt="Pills" style="width: 24px; height: 24px; filter: invert(47%) sepia(34%) saturate(795%) hue-rotate(125deg) brightness(97%) contrast(93%);">
+                            <span>Daily Meds</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="med-item">
+                                <div class="med-info">
+                                    <h4>Vitamin D3</h4>
+                                    <p>8:00 AM • After Breakfast</p>
+                                </div>
+                                <div class="med-status checked"><i class="ph-bold ph-check"></i></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card floating-card card-2">
+                        <div class="card-header">
+                            <i class="ph-duotone ph-chart-line-up" style="font-size: 24px; color: var(--accent-purple);"></i>
+                            <span>Adherence</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="metric">95<span>%</span></h3>
+                            <div class="trend positive"><i class="ph-bold ph-trend-up"></i> Excellent</div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card floating-card card-3">
+                        <div class="card-header">
+                            <img src="assets/icons/upcoming.svg" alt="Upcoming" style="width: 24px; height: 24px; filter: invert(75%) sepia(35%) saturate(840%) hue-rotate(125deg) brightness(93%) contrast(92%);">
+                            <span>Next Dose</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="appt-info">
+                                <h4>Ibuprofen</h4>
+                                <p>Today, 2:30 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Everything you need for your health</h2>
+                <p class="section-description">MedAlerto replaces multiple health apps with one clean, unified dashboard.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card glass-card fade-up">
+                    <div class="feature-icon bg-blue">
+                        <img src="assets/icons/pills.svg" alt="Pills" style="width: 24px; height: 24px;">
+                    </div>
+                    <h3 class="feature-title">Smart Reminders</h3>
+                    <p class="feature-desc">Never miss a dose. MedAlerto alerts you exactly when and how to take your medication.</p>
+                </div>
+
+                <div class="feature-card glass-card fade-up delay-1">
+                    <div class="feature-icon bg-purple">
+                        <img src="assets/icons/chart.svg" alt="Chart" style="width: 24px; height: 24px;">
+                    </div>
+                    <h3 class="feature-title">Dashboard Overview</h3>
+                    <p class="feature-desc">View your daily medical schedule and adherence rate from an elegant dashboard.</p>
+                </div>
+
+                <div class="feature-card glass-card fade-up delay-2">
+                    <div class="feature-icon bg-cyan">
+                        <i class="ph ph-bell-ringing"></i>
+                    </div>
+                    <h3 class="feature-title">Reliable Alerts</h3>
+                    <p class="feature-desc">Get robust, full-screen notifications customized for your important prescriptions.</p>
+                </div>
+
+                <div class="feature-card glass-card fade-up">
+                    <div class="feature-icon bg-orange">
+                        <i class="ph ph-chart-line-up"></i>
+                    </div>
+                    <h3 class="feature-title">Health Reports</h3>
+                    <p class="feature-desc">Visualize your medical journey with beautiful, easy-to-understand reports and insights.</p>
+                </div>
+
+                <div class="feature-card glass-card fade-up delay-1">
+                    <div class="feature-icon bg-pink">
+                        <img src="assets/icons/profile.svg" alt="Profile" style="width: 24px; height: 24px;">
+                    </div>
+                    <h3 class="feature-title">Patient Profiles</h3>
+                    <p class="feature-desc">Manage multiple patient profiles within one application interface securely.</p>
+                </div>
+
+                <div class="feature-card glass-card fade-up delay-2">
+                    <div class="feature-icon bg-green">
+                        <i class="ph ph-shield-check"></i>
+                    </div>
+                    <h3 class="feature-title">Secure & Private</h3>
+                    <p class="feature-desc">Your health data is encrypted and securely stored. Only you have the key.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Screens Section -->
+    <section id="screens" class="screens-section section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Inside the MedAlerto App</h2>
+                <p class="section-description">A beautiful, connected experience across all your health needs.</p>
+            </div>
+            
+            <div class="screens-showcase" style="display: grid; gap: 3rem; margin-top: 4rem;">
+                <!-- Screen 1 -->
+                <div class="screen-item fade-up" style="display: flex; gap: 3rem; align-items: center;">
+                    <div class="screen-visual glass-card" style="flex: 1; padding: 4rem; text-align: center; font-size: 3rem; color: var(--accent-primary);">
+                        <i class="ph-duotone ph-rocket-launch"></i>
+                    </div>
+                    <div class="screen-text" style="flex: 1;">
+                        <h3>1. Onboarding & Setup</h3>
+                        <p style="color: var(--text-secondary); margin-top: 1rem; font-size: 1.1rem;">Get started seamlessly with our 3-step onboarding flow. Connect your profile and define your baseline health metrics in under a minute.</p>
+                    </div>
+                </div>
+                
+                <!-- Screen 2 -->
+                <div class="screen-item fade-up reverse" style="display: flex; flex-direction: row-reverse; gap: 3rem; align-items: center;">
+                    <div class="screen-visual glass-card" style="flex: 1; padding: 4rem; text-align: center; font-size: 3rem; color: var(--accent-purple);">
+                        <i class="ph-duotone ph-squares-four"></i>
+                    </div>
+                    <div class="screen-text" style="flex: 1;">
+                        <h3>2. Health Dashboard</h3>
+                        <p style="color: var(--text-secondary); margin-top: 1rem; font-size: 1.1rem;">Your daily command center. See your medication adherence, today's schedule, and pending medication right when you open the app.</p>
+                    </div>
+                </div>
+
+                <!-- Screen 3 -->
+                <div class="screen-item fade-up" style="display: flex; gap: 3rem; align-items: center;">
+                    <div class="screen-visual glass-card" style="flex: 1; padding: 4rem; text-align: center;">
+                        <img src="assets/icons/pills.svg" alt="Pills" style="width: 60px; height: 60px; filter: invert(75%) sepia(35%) saturate(840%) hue-rotate(125deg) brightness(93%) contrast(92%);">
+                    </div>
+                    <div class="screen-text" style="flex: 1;">
+                        <h3>3. Medication Tracker</h3>
+                        <p style="color: var(--text-secondary); margin-top: 1rem; font-size: 1.1rem;">A dedicated screen for managing prescriptions. Check off your doses, view your daily timeline, and receive timely push notifications.</p>
+                    </div>
+                </div>
+
+                <!-- Screen 5 -->
+                <div class="screen-item fade-up reverse" style="display: flex; flex-direction: row-reverse; gap: 3rem; align-items: center;">
+                    <div class="screen-visual glass-card" style="flex: 1; padding: 4rem; text-align: center;">
+                        <img src="assets/icons/profile.svg" alt="Profile" style="width: 60px; height: 60px; filter: invert(47%) sepia(34%) saturate(795%) hue-rotate(125deg) brightness(97%) contrast(93%);">
+                    </div>
+                    <div class="screen-text" style="flex: 1;">
+                        <h3>4. Secure Profile</h3>
+                        <p style="color: var(--text-secondary); margin-top: 1rem; font-size: 1.1rem;">Manage your data, configure your notification preferences, and adjust language settings in a highly secure, private environment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta section">
+        <div class="container">
+            <div class="cta-box glass-card fade-up">
+                <div class="cta-content">
+                    <h2>Take control of your health today.</h2>
+                    <p>Join the thousands of users who have transformed their health routine with MedAlerto.</p>
+                    <a href="#" class="btn btn-primary btn-large">Download Now</a>
+                </div>
+                <div class="cta-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <img src="assets/icons/app_icon.png" alt="MedAlerto Logo" style="width: 32px; height: 32px; border-radius: 6px;">
+                        <span>MedAlerto</span>
+                    </a>
+                    <p>Your beautiful, modern health tracking companion.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Your personal tablet reminder & health companion - Manage every dose, zero missed.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="ph-fill ph-github-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Security</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 MedAlerto. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
